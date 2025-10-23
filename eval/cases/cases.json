@@ -1,0 +1,38 @@
+[
+  {
+    "name": "F1 Germany wages with FICA",
+    "inputs": {
+      "country": "Germany",
+      "visa": "F-1",
+      "entry_year": 2024,
+      "tax_year": 2024,
+      "declared_residency": "nonresident",
+      "income_type": "wages",
+      "w2_box1": 12500,
+      "fica_ss": 775,
+      "fica_medicare": 181
+    },
+    "expect": {
+      "has_treaty": true,
+      "has_fica": true
+    }
+  },
+  {
+    "name": "F1 India fellowship no FICA",
+    "inputs": {
+      "country": "India",
+      "visa": "F-1",
+      "entry_year": 2023,
+      "tax_year": 2024,
+      "declared_residency": "nonresident",
+      "income_type": "fellowship",
+      "w2_box1": 3000,
+      "fica_ss": 0,
+      "fica_medicare": 0
+    },
+    "expect": {
+      "has_treaty": false,
+      "has_fica": false
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{"country": "Germany", "income_type": "wages", "article": "20", "limit_usd": 5000, "conditions": ["student/trainee", "duration<=2y"], "cite": "IRS Pub 901, DEU Art.20"}
+{"country": "India", "income_type": "wages", "article": "21", "limit_usd": 5000, "conditions": ["student/trainee"], "cite": "IRS Pub 901, IND Art.21"}
+{"country": "Israel", "income_type": "fellowship", "article": "23", "limit_usd": 3000, "conditions": ["student", "purpose=study"], "cite": "IRS Pub 901, ISR Art.23"}
+{"country": "China", "income_type": "wages", "article": "20", "limit_usd": 5000, "conditions": ["student/trainee", "duration<=1y"], "cite": "IRS Pub 901, CHN Art.20"}
+{"country": "Korea", "income_type": "wages", "article": "20", "limit_usd": 2000, "conditions": ["student/trainee"], "cite": "IRS Pub 901, KOR Art.20"}

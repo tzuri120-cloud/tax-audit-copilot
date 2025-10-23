@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+pdfplumber
+pytesseract
+Pillow
+pandas
+python-dateutil
+numpy
+streamlit
